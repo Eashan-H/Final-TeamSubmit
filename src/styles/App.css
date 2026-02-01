@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
 /* Root Variables - Cosmic Color Palette */
 :root {
   --space-black: #0a0a1e;
@@ -12,25 +14,6 @@
   --text-gray: #d1d5db;
   --text-dim: #9ca3af;
 }
-
-/* Global Reset */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: 'Neue Montreal', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  background: linear-gradient(180deg, #0a0a1e 0%, #1a1a3e 50%, #0f0f2e 100%);
-  color: var(--text-white);
-  overflow-x: hidden;
-  overflow-y: hidden; /* Added to prevent vertical scrolling */
-  min-height: 100vh;
-}
-
-/* Custom Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
 
 .app {
   position: relative;
